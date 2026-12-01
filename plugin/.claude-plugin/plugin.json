@@ -1,0 +1,8 @@
+{
+  "name": "mrust",
+  "version": "0.2.0",
+  "description": "Rust toolchain MCP plus skills: structured, ranked diagnostics, E0xxx explanations, a bounded fix-until-compiles loop, and compiler-verified cookbooks for ownership, async/Tokio and idiomatic Rust.",
+  "author": {
+    "name": "mrust"
+  }
+}

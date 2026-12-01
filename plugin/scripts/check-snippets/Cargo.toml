@@ -1,0 +1,8 @@
+[package]
+name = "check-snippets"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "Compile every ```rust block in the mrust skills and check it behaves as tagged."
+
+[dependencies]
